@@ -65,9 +65,3 @@ I build across **Solutions Engineering, backend/ML, and full-stack** — from ta
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aaryansm11&hide_border=true&theme=tokyonight&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6" />
 
 </div>
-
----
-
-<div align="center">
-📫 <b>aaryanmaralihalli@gmail.com</b> &nbsp;·&nbsp; open to AI/ML, SDE & Solutions roles
-</div>
